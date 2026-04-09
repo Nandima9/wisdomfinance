@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>WIZDOM | Finance &amp; Advisory</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#93000a",
+                        "error-container": "#ffdad6",
+                        "primary": "#000f22",
+                        "on-surface": "#191c1d",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-container": "#00567f",
+                        "on-background": "#191c1d",
+                        "secondary": "#0e6491",
+                        "on-tertiary-container": "#5c91b5",
+                        "tertiary-fixed-dim": "#98cdf3",
+                        "surface": "#f8f9fa",
+                        "on-tertiary": "#ffffff",
+                        "tertiary": "#00101c",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-tertiary-fixed": "#001e2e",
+                        "on-secondary-fixed": "#001e30",
+                        "outline": "#74777e",
+                        "primary-fixed": "#d2e4ff",
+                        "background": "#f8f9fa",
+                        "on-primary-fixed-variant": "#314865",
+                        "surface-container-low": "#f3f4f5",
+                        "surface-tint": "#49607e",
+                        "error": "#ba1a1a",
+                        "inverse-on-surface": "#f0f1f2",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#2e3132",
+                        "surface-dim": "#d9dadb",
+                        "tertiary-container": "#00273b",
+                        "surface-container-high": "#e7e8e9",
+                        "on-surface-variant": "#43474d",
+                        "on-primary-container": "#768dad",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#8dcdff",
+                        "inverse-primary": "#b0c8eb",
+                        "secondary-fixed": "#cae6ff",
+                        "primary-container": "#0a2540",
+                        "primary-fixed-dim": "#b0c8eb",
+                        "on-secondary-fixed-variant": "#004b70",
+                        "on-primary": "#ffffff",
+                        "outline-variant": "#c4c6ce",
+                        "tertiary-fixed": "#c8e6ff",
+                        "surface-bright": "#f8f9fa",
+                        "surface-container": "#edeeef",
+                        "on-tertiary-fixed-variant": "#064c6c",
+                        "surface-variant": "#e1e3e4",
+                        "secondary-container": "#88cbfd",
+                        "on-primary-fixed": "#001c37"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f8f9fa; color: #000f22; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24; }
+        .glass-nav { backdrop-filter: blur(20px); }
+        .tonal-gradient { background: linear-gradient(135deg, #000f22 0%, #0a2540 100%); }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-slate-50/80 dark:bg-slate-950/80 backdrop-blur-xl">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-12 py-6">
+<div class="text-2xl font-semibold tracking-tighter text-slate-950 dark:text-white">WIZDOM</div>
+<div class="hidden md:flex items-center space-x-10">
+<a class="text-slate-950 dark:text-white font-semibold border-b-2 border-teal-600 pb-1 font-['Inter'] font-light tracking-tight" href="#">Homepage</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 transition-colors font-['Inter'] font-light tracking-tight" href="#">Services</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 transition-colors font-['Inter'] font-light tracking-tight" href="#">About</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 transition-colors font-['Inter'] font-light tracking-tight" href="#">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-xl font-medium text-sm tracking-wide hover:bg-primary-container transition-all scale-95 duration-200 ease-in-out">
+                Book a Call
+            </button>
+</div>
+</nav>
+<main class="pt-32">
+<!-- Hero Section -->
+<section class="max-w-7xl mx-auto px-12 py-32 md:py-48 grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+<div class="md:col-span-8">
+<span class="text-[12px] font-bold tracking-[0.05em] uppercase text-secondary mb-6 block">Established Expertise</span>
+<h1 class="text-primary text-[3.5rem] leading-[1.1] font-semibold tracking-[-0.04em] mb-8">
+                    Wisdom in every decision.
+                </h1>
+<p class="text-on-surface-variant text-2xl leading-[1.6] max-w-2xl mb-12">
+                    Personalised mortgage &amp; finance solutions from a 33-year banking leader. We translate complex financial data into clear, actionable pathways for your future.
+                </p>
+<div class="flex flex-col sm:flex-row gap-6">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-xl text-lg font-medium hover:bg-primary-container transition-all">
+                        Check your borrowing power
+                    </button>
+<button class="bg-surface-container-high text-primary px-8 py-4 rounded-xl text-lg font-medium hover:bg-surface-container-highest transition-all">
+                        Book a strategy call
+                    </button>
+</div>
+</div>
+<div class="md:col-span-4 relative">
+<div class="aspect-[4/5] rounded-3xl overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover grayscale opacity-90" data-alt="Modern architectural glass building reflecting a soft sunrise, clean lines, minimalist aesthetic, professional finance atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALMtzQ3lltfC5A2MIH-fzud9TRcU5wP3MDk29fWxclTUuWJqa4NfxrrxWcGQy5uBkkGS7DdTwor31zQPYh1xS7rXSWsFw4u4nBQogQHOgtfGkXs8sMU6wdDNm4XQWCrIKsUq8c8ZTvqbF32Le7nyvBRPzYgBxkUzTl_5q2-QAwpQi9A_zz8fIv3cs0Z4XPnnQNrYSqNnKFvTlmkISvy8UJxQYntiKBwYJdyMUoJ3ALXBKuLQtCNEyxLUyOF_f3RdS-SbF6Nt_X7MbD"/>
+</div>
+</div>
+</section>
+<!-- Section 2: About Chandika & Wizdom -->
+<section class="bg-surface-container-low py-32">
+<div class="max-w-7xl mx-auto px-12 grid grid-cols-1 md:grid-cols-12 gap-24 items-center">
+<div class="md:col-span-5">
+<div class="aspect-[3/4] bg-white rounded-xl overflow-hidden shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Professional portrait of an experienced male banking leader in a tailored dark navy suit, soft office lighting, high-end editorial style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJVF4itxR9T9R_Is0SdiYS1iX0c_ey5b7dh_HkCAdr46NP9yvJoNObLURVMk2RZk-cTqREgV9ngYxfJtVXKJYCtWij5xHAOCzekBPboj6rKD1rQIqMC8zelqnOsSatAXUGaNnPyRuXbjqv5RO75BnTyw2F8PhI4DBav0h5ZOg9BnAl4qYtfsmdOxal11UmzVCTXk-6aWNxRmeCs5QaTB69S6aKaJVqDHq7yfrtGz6_Qvv9g18VKyakw72LgPYnGiczA5F8joSR6hqS"/>
+</div>
+</div>
+<div class="md:col-span-7">
+<h2 class="text-[2rem] font-medium tracking-[-0.02em] mb-8 text-primary">Behind the Wizdom</h2>
+<p class="text-[1.125rem] leading-[1.8] text-on-surface-variant mb-6">
+                        Founded by Chandika, a banking veteran with over three decades of institutional leadership, Wizdom Finance &amp; Advisory was born from a singular vision: to bring the sophistication of high-level banking to the personal lending market.
+                    </p>
+<p class="text-[1.125rem] leading-[1.8] text-on-surface-variant italic border-l-4 border-secondary pl-8 py-2">
+                        "Finance isn't just about numbers; it's about the security and the freedom those numbers provide. My role is to ensure your structure is as solid as your ambition."
+                    </p>
+</div>
+</div>
+</section>
+<!-- Section 3: Services Grid -->
+<section class="py-40 bg-surface">
+<div class="max-w-7xl mx-auto px-12">
+<div class="mb-24 flex justify-between items-end">
+<div>
+<span class="text-[12px] font-bold tracking-[0.05em] uppercase text-secondary mb-4 block">Precision Services</span>
+<h2 class="text-[2rem] font-medium tracking-[-0.02em] text-primary">Tailored Financial Architecture</h2>
+</div>
+<div class="hidden md:block">
+<a class="text-secondary font-semibold border-b-2 border-secondary/20 pb-1 hover:border-secondary transition-all" href="#">View all services</a>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Home Loans -->
+<div class="bg-surface-container-lowest p-10 rounded-xl group hover:shadow-xl hover:shadow-primary/5 transition-all duration-500">
+<span class="material-symbols-outlined text-secondary text-4xl mb-8" data-icon="home">home</span>
+<h3 class="text-[1.375rem] font-semibold mb-4 text-primary">Home Loans</h3>
+<p class="text-on-surface-variant leading-relaxed">Strategic pathways for first-time buyers and seasoned owners alike.</p>
+</div>
+<!-- Refinancing -->
+<div class="bg-surface-container-lowest p-10 rounded-xl group hover:shadow-xl hover:shadow-primary/5 transition-all duration-500">
+<span class="material-symbols-outlined text-secondary text-4xl mb-8" data-icon="sync">sync</span>
+<h3 class="text-[1.375rem] font-semibold mb-4 text-primary">Refinancing</h3>
+<p class="text-on-surface-variant leading-relaxed">Optimising your debt structure to align with current market dynamics.</p>
+</div>
+<!-- Investment -->
+<div class="bg-surface-container-lowest p-10 rounded-xl group hover:shadow-xl hover:shadow-primary/5 transition-all duration-500">
+<span class="material-symbols-outlined text-secondary text-4xl mb-8" data-icon="trending_up">trending_up</span>
+<h3 class="text-[1.375rem] font-semibold mb-4 text-primary">Investment</h3>
+<p class="text-on-surface-variant leading-relaxed">Capital-efficient strategies for portfolio growth and diversification.</p>
+</div>
+<!-- Commercial -->
+<div class="bg-surface-container-lowest p-10 rounded-xl group hover:shadow-xl hover:shadow-primary/5 transition-all duration-500">
+<span class="material-symbols-outlined text-secondary text-4xl mb-8" data-icon="business">business</span>
+<h3 class="text-[1.375rem] font-semibold mb-4 text-primary">Commercial</h3>
+<p class="text-on-surface-variant leading-relaxed">Specialised lending solutions for business growth and assets.</p>
+</div>
+<!-- Professional Lending -->
+<div class="bg-surface-container-lowest p-10 rounded-xl group hover:shadow-xl hover:shadow-primary/5 transition-all duration-500">
+<span class="material-symbols-outlined text-secondary text-4xl mb-8" data-icon="verified">verified</span>
+<h3 class="text-[1.375rem] font-semibold mb-4 text-primary">Professional Lending</h3>
+<p class="text-on-surface-variant leading-relaxed">Bespoke facilities for medical, legal, and accounting professionals.</p>
+</div>
+<!-- Borrowing Capacity -->
+<div class="bg-surface-container-lowest p-10 rounded-xl group hover:shadow-xl hover:shadow-primary/5 transition-all duration-500">
+<span class="material-symbols-outlined text-secondary text-4xl mb-8" data-icon="calculate">calculate</span>
+<h3 class="text-[1.375rem] font-semibold mb-4 text-primary">Borrowing Capacity</h3>
+<p class="text-on-surface-variant leading-relaxed">Precision assessment of your market-ready financial strength.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Trust Section -->
+<section class="py-40 bg-primary text-white overflow-hidden relative">
+<div class="absolute inset-0 opacity-10">
+<img class="w-full h-full object-cover" data-alt="Subtle dark navy abstract flowing silk texture with gentle light gradients, minimal and sophisticated" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEm2AkS7KwmqcNEFWBtsgpxUlt6LagbzfRGA5D54HIVvAJIRYjA7KoOrRHSWqWvIW4NeLmxlRwCKpFxN_k3rouS6t4iZht-huCiJEGpmjFLklGBylaK5l1AP6icLwxzWbgEgC738DAVOMie9eRfPT_xD-EOcQSPWS42m2oJUJD3v9p0EIQh3O-i7t3krQkzX-pqrEcHveeH0pvQM0dbqSxuAWfnT1JfGA0TqxBzqPdfp8PV-MgtZHWbaRSq8iPunIZU6oXYQTGM4uI"/>
+</div>
+<div class="max-w-4xl mx-auto px-12 relative z-10 text-center">
+<div class="flex justify-center gap-1 mb-8">
+<span class="material-symbols-outlined text-secondary" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<h2 class="text-[2rem] font-medium tracking-tight mb-12 italic leading-relaxed">
+                    "Chandika's depth of banking knowledge is unparalleled. He didn't just find me a loan; he engineered a financial structure that saved us thousands and gave us total peace of mind."
+                </h2>
+<div>
+<p class="font-bold tracking-widest uppercase text-xs text-secondary-container mb-2">Private Wealth Client</p>
+<p class="text-on-primary-container">Director, Tier 1 Legal Firm</p>
+</div>
+</div>
+</section>
+<!-- Section 5: Why Choose Wizdom -->
+<section class="py-40 bg-surface">
+<div class="max-w-7xl mx-auto px-12">
+<div class="text-center mb-24">
+<h2 class="text-[2rem] font-medium tracking-[-0.02em] text-primary">The Sovereign Difference</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-24">
+<div class="flex flex-col items-start">
+<span class="text-primary font-bold text-4xl mb-6 opacity-20">01.</span>
+<h3 class="text-[1.375rem] font-semibold mb-4 text-primary">Unrivalled Expertise</h3>
+<p class="text-on-surface-variant leading-relaxed">Leveraging 33 years inside the banking system to negotiate terms that others simply cannot access.</p>
+</div>
+<div class="flex flex-col items-start">
+<span class="text-primary font-bold text-4xl mb-6 opacity-20">02.</span>
+<h3 class="text-[1.375rem] font-semibold mb-4 text-primary">Radical Personalisation</h3>
+<p class="text-on-surface-variant leading-relaxed">No templates. No generic models. Every solution is architectural—built for your specific lifestyle and legacy.</p>
+</div>
+<div class="flex flex-col items-start">
+<span class="text-primary font-bold text-4xl mb-6 opacity-20">03.</span>
+<h3 class="text-[1.375rem] font-semibold mb-4 text-primary">Results Oriented</h3>
+<p class="text-on-surface-variant leading-relaxed">We measure success by your long-term wealth position, not just the approval of a transaction.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-100 dark:bg-slate-900 w-full border-t border-slate-200 dark:border-slate-800">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto px-12 py-20">
+<div class="md:col-span-1">
+<div class="text-xl font-bold tracking-tighter text-slate-900 dark:text-white mb-6">WIZDOM</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed mb-6 font-['Inter']">
+                    Elevating the standard of financial advisory through experience and architectural precision.
+                </p>
+</div>
+<div>
+<h4 class="text-primary font-bold text-xs uppercase tracking-widest mb-6">Explore</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 hover:underline decoration-teal-500 underline-offset-4 transition-all text-sm" href="#">Services</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 hover:underline decoration-teal-500 underline-offset-4 transition-all text-sm" href="#">Case Studies</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 hover:underline decoration-teal-500 underline-offset-4 transition-all text-sm" href="#">Strategy Center</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-primary font-bold text-xs uppercase tracking-widest mb-6">Governance</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 hover:underline decoration-teal-500 underline-offset-4 transition-all text-sm" href="#">Office Details</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 hover:underline decoration-teal-500 underline-offset-4 transition-all text-sm" href="#">Privacy Policy</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 hover:underline decoration-teal-500 underline-offset-4 transition-all text-sm" href="#">Terms of Service</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 hover:underline decoration-teal-500 underline-offset-4 transition-all text-sm" href="#">MFAA Credentials</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-primary font-bold text-xs uppercase tracking-widest mb-6">Connect</h4>
+<a class="flex items-center gap-2 text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 group transition-all text-sm" href="#">
+<span class="material-symbols-outlined text-lg">public</span>
+                    LinkedIn
+                </a>
+<div class="mt-8 pt-8 border-t border-slate-200 dark:border-slate-800">
+<p class="text-xs text-slate-400">ABN: 54 123 456 789</p>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-12 py-8 border-t border-slate-200 dark:border-slate-800">
+<p class="text-slate-500 dark:text-slate-400 text-sm tracking-wide leading-relaxed font-['Inter']">
+                © 2024 Wizdom Finance &amp; Advisory. All rights reserved. MFAA Accredited Member.
+            </p>
+</div>
+</footer>
+</body></html>
